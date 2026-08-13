@@ -1,0 +1,6 @@
+{
+  "name": "CardioSync",
+  "description": "Medical-grade health dashboard app for ESP32-S3 BLE heart monitor, real-time ECG/Phonocardiogram visualization, 15s clip recording, and AI diagnostic reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
